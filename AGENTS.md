@@ -18,46 +18,33 @@ Before starting any task, you **MUST** explore these directories and files. Read
 the files that define general behavior and those relevant to the task, then 
 follow their applicable instructions.
 
-The user-level directory is organized as follows:
-
-```text
-memory/
-├── behavior.md                  # general behavior to follow in every task
-├── communication.md             # response style and communication to use
-├── reasoning.md                 # reasoning preferences to use
-├── research.md                  # preferences for research and verification
-├── conventions/
-│   ├── general.md               # general conventions
-│   ├── code_comments.md         # comment style
-│   ├── file_naming.md           # file naming rules
-│   ├── repository_structure.md  # project directory layout
-│   ├── languages/
-│   │   ├── markdown.md          # Markdown formatting
-│   │   └── python.md            # Python conventions
-│   └── tools/
-│       └── git.md               # branches, commits and pull requests
-└── development/
-    ├── code_exploration.md      # code analysis and tracing
-    ├── documentation.md         # documentation and memory maintenance
-    ├── planning.md              # instructions to follow when writing a plan
-    ├── principles.md            # design and implementation principles
-    └── workflow.md              # development and verification steps
-```
-
-Keep this map up to date when memory files are added, moved or removed.
+Update the includes below when memory files are added, moved or removed.
 Add relevant information and learnings to the appropriate user-level or
 project-level memory files.
 
 Do not duplicate memory contents in `CLAUDE.md` or `AGENTS.md`.
 
-## Behavior
+### General preferences
+
 @memory/behavior.md
-
-## Communication
 @memory/communication.md
-
-## Reasoning
 @memory/reasoning.md
-
-## Research
 @memory/research.md
+
+### Conventions
+
+@memory/conventions/general.md
+@memory/conventions/code_comments.md
+@memory/conventions/file_naming.md
+@memory/conventions/repository_structure.md
+@memory/conventions/languages/markdown.md
+@memory/conventions/languages/python.md
+@memory/conventions/tools/git.md
+
+### Development
+
+@memory/development/code_exploration.md
+@memory/development/documentation.md
+@memory/development/planning.md
+@memory/development/principles.md
+@memory/development/workflow.md
